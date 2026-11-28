@@ -1,0 +1,32 @@
+horizons: [1, 2, 3, 4]
+cv_step_weeks: 4
+first_origin: null            # set at CP1
+last_train_seq: 991
+test_seq_range: [992, 1032]
+refit_every_weeks:
+  cheap: 1  # Ridge/ElasticNet refit at every origin
+  expensive: 52  # SARIMA, RF, GBM, MLP, LSTM refit yearly
+pca_k: 7
+target_scale_default: log1p
+dev_window: null              # set at CP1
+compute_budget_hours:
+  sarima: 6                   # CP0: 2026-11-28
+  rf_gbm: 4                   # CP0: 2026-11-28
+  lstm: 10                    # CP0: 2026-11-28
+top_burden_districts: null    # set in Phase 1
+epidemic_week_rule: null      # set in Phase 1
+seeds: null                   # set in Phase 9
+
+# Locked input file paths (verified 2026-11-28)
+locked_inputs:
+  validated_cases: "data/processed/validated_weekly_cases.csv"
+  pca_dataset: "data/processed/phase2_pca_transformed_dataset.csv"
+  pca_loadings: "data/processed/phase2_pca_loadings.csv"
+  covariance_matrix: "data/processed/phase2_covariance_matrix.csv"
+  correlation_pairs: "data/processed/phase2_correlation_pairs.csv"
+  component_selection: "data/processed/phase2_component_selection.csv"
+  scaler_pkl: "data/processed/phase2_scaler.pkl"
+  pca_pkl: "data/processed/phase2_pca.pkl"
+
+# Phase 2 feature engineering code
+phase2_code: "Feature_engineering.ipynb"

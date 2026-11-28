@@ -1,0 +1,34 @@
+# Dengue Forecasting Component 1 - Model Benchmarking
+# Target: WSL2 Ubuntu with Python 3.10 or 3.11
+# Updated: 2026-11-28 (WSL2 migration for TensorFlow GPU support)
+
+# Core data science
+pandas>=3.0.0
+numpy>=1.24.0,<2.0.0  # TensorFlow compatibility
+pyarrow>=14.0.0
+
+# Machine learning
+scikit-learn>=1.3.0
+statsmodels>=0.14.0
+lightgbm>=4.0.0  # CPU version (per user instruction)
+
+# Deep learning (TensorFlow with CUDA GPU support on WSL2)
+# Per PP_Group_41.pdf section 13.3.3
+tensorflow>=2.15.0,<2.17.0  # CUDA-enabled on Linux
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Utilities
+joblib>=1.3.0
+psutil>=5.9.0
+
+# Optional: XGBoost fallback if LightGBM fails
+# xgboost>=2.0.0
+
+# Note: This requirements.txt is for WSL2/Linux environment
+# TensorFlow GPU support requires:
+# - WSL2 with Ubuntu
+# - NVIDIA driver for WSL2 (Windows host)
+# - No CUDA toolkit installation needed in WSL2
