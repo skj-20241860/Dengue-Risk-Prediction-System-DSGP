@@ -1,4 +1,17 @@
 {
+  "feats_PCA": [
+    "week_of_year",
+    "month",
+    "sin_week",
+    "cos_week",
+    "SPC1",
+    "SPC2",
+    "SPC3",
+    "SPC4",
+    "SPC5",
+    "SPC6",
+    "SPC7"
+  ],
   "feats_A": [
     "nat_log",
     "week_of_year",
@@ -18,23 +31,7 @@
     "diff_1",
     "diff_4",
     "western_share",
-    "western_share_lag1",
-    "PC1",
-    "PC1_lag1",
-    "PC1_lag4",
-    "PC2",
-    "PC2_lag1",
-    "PC2_lag4",
-    "PC3",
-    "PC3_lag1",
-    "PC3_lag4",
-    "PC1_roll4",
-    "PC4",
-    "PC5",
-    "PC6",
-    "PC7",
-    "PC8",
-    "PC9"
+    "western_share_lag1"
   ],
   "feats_B": [
     "nat_log",
@@ -48,19 +45,30 @@
     "diff_1",
     "diff_4",
     "western_share",
-    "western_share_lag1",
-    "PC2",
-    "PC2_lag1",
-    "PC2_lag4",
-    "PC3",
-    "PC3_lag1",
-    "PC3_lag4",
-    "PC4",
-    "PC5",
-    "PC6",
-    "PC7",
-    "PC8",
-    "PC9"
+    "western_share_lag1"
+  ],
+  "stat_cols": [
+    "nat_log",
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_4",
+    "lag_8",
+    "lag_52",
+    "roll_mean_4",
+    "roll_mean_8",
+    "roll_std_4",
+    "roll_std_8",
+    "diff_1",
+    "diff_4",
+    "western_share",
+    "western_share_lag1"
+  ],
+  "cal_cols": [
+    "week_of_year",
+    "month",
+    "sin_week",
+    "cos_week"
   ],
   "horizons": [
     1,
